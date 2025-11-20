@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="utf-8">
+<!-- 
+	+---------------------------------------------------------------------------+
+	|   A website based on the TYPO3 template by NITSANTech.com | T3Planet.com  |
+	+---------------------------------------------------------------------------+
+
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2025 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<link rel="icon" href="//fileadmin/user_upload/favicon.png" type="image/png">
+<title>Rwanda Coding Academy: contactUs</title>
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta name="twitter:card" content="summary" />
+
+
+<link rel="stylesheet" href="/typo3conf/ext/ns_basetheme/Resources/Public/css/ns_basetheme.css?1682403794" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/css/bootstrap.min.css?1659960810" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/fontawesome-free/css/all.min.css?1659960810" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kaushan+Script" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/agency.css?1743587661" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom.css?1761229814" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom2.css?1761229886" media="all">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/file_list/Resources/Public/Css/file_list.css?1743586914" media="all">
+
+
+
+
+
+
+<script data-ignore="1" data-cookieconsent="statistics" type="text/plain"></script><!-- Begin Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
+<script type="text/javascript" data-ignore="1">
+    window.cookieconsent_options = {
+        js:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookieconsent.min.js',
+        css:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/css/cookieconsent.min.css',
+        content: {
+            message:'We use cookies and other tracking technologies to personalize and improve your experience. By continuing to use our website, you consent to this.',
+            dismiss:'Accept',
+            allow:'Accept',
+            deny: 'Decline',
+            link:'Learn More',
+            href:'/terms-of-use',
+            policy: 'Cookie Policy',
+        },
+        theme: 'edgeless',
+        position: 'bottom-right',
+        type: 'opt-out',
+        dismissOnScroll: parseInt('0')||false,
+        palette: {
+            popup: {
+                background: '#212529',
+                text: '#FFFFFF'
+            },
+            button: {
+                background: '#FED136',
+                text: '#FFFFFF',
+            }
+        }
+    };
+</script>
+<script type="text/javascript" data-ignore="1" defer src="https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookie.min.js?v=9.5.2"></script>
+<!-- End Cookie Consent plugin -->
+<style></style>
+<link rel="canonical" href="https://rca.ac.rw/contact"/>
+</head>
+<body class="content"  id="page-top">
+<!-- Header -->
+<!-- Navigation -->
+<nav
+  class="navbar navbar-expand-lg navbar-dark fixed-top justify-content-around"
+  id="mainNav"
+>
+  <div class="row">
+    
+        <a class="navbar-brand js-scroll-trigger" href="/">
+          <img
+            src="/fileadmin/ns_theme_agency/rca_logo.png"
+            alt="logo"
+            class="angency-logo"
+            style="margin-right: 55px"
+          />
+          
+        </a>
+      
+    <button
+      class="navbar-toggler navbar-toggler-right"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarResponsive"
+      aria-controls="navbarResponsive"
+      aria-label="Toggle navigation"
+    >
+      Menu
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      
+  <ul class="navbar-nav text-uppercase ml-auto">
+    <li class="nav-item">
+      <a
+        href="/"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Home
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="about-rca"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        About RCA
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="academics"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Academics
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="news"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        News
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="innovations"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Innovations
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="publications"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Publications
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="campus-life"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Campus Life
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="admissions"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Admissions
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="contact"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Contact Us
+      </a>
+    </li>
+  </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+
+
+<!--TYPO3SEARCH_begin-->
+
+	<!-- Render main content colpost=0 -->
+	
+<div id="c56" class="frame frame-default frame-type-html frame-layout-0 "><!-- Hero Section --><section class="hero"><div class="hero__media">button
+    <div class="hero__image-container"><img 
+        src="fileadmin/user_upload/hero_image.png" 
+        alt="Contact Us at Rwanda Coding Academy" 
+        class="hero__background active"
+        id="heroBackground"
+      ></div><div class="hero__overlay"></div></div><div class="hero__container"><div class="hero__content"><h1 class="hero__title">Contact Us</h1><p class="hero__description">
+        Have any questions or inquiries? Get in touch with us at Rwanda Coding Academy. We're here to assist you with all your needs.
+      </p><p class="hero__text">
+        Whether you're interested in our programs, have admission-related queries, or want more information about RCA, our team is ready to help. Reach out today!
+      </p></div></div></section></div>
+
+
+<div id="c80" class="frame frame-default frame-type-html frame-layout-0 "><section class="rca-contact-section"><div class="rca-contact-info"><h2>Contact Information</h2><div class="rca-info-item"><span class="rca-icon">📍</span><div><h3>Address</h3><p>Nyabihu District, Western Province, Rwanda</p></div></div><div class="rca-info-item"><span class="rca-icon">📞</span><div><h3>Phone</h3><p>+250 788 548 000</p></div></div><div class="rca-info-item"><span class="rca-icon">✉️</span><div><h3>Email</h3><p>info@rca.ac.rw</p></div></div><div class="rca-info-item"><span class="rca-icon">🕒</span><div><h3>Office Hours</h3><p>Monday - Friday: 8:00 AM - 5:00 PM</p></div></div></div><div class="rca-contact-form"><h2>Send Us a Message</h2><form action="#" method="POST"><div class="rca-form-group"><label for="name">Full Name</label><input type="text" id="name" name="name" class="rca-form-control" required></div><div class="rca-form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" class="rca-form-control" required></div><div class="rca-form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" class="rca-form-control" required></div><div class="rca-form-group"><label for="message">Message</label><textarea id="message" name="message" class="rca-form-control" required></textarea></div><button type="submit" class="rca-btn">Send Message</button></form></div></section></div>
+
+
+	
+
+<!--TYPO3SEARCH_end-->
+
+<!-- Footer -->
+<!-- Footer -->
+
+<footer id="contact">
+  <div>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="row mt-4 px-4">
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Quick Links</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="/about">About RCA</a></li>
+              <li><a href="/">Academic Programs</a></li>
+              <li><a href="/admissions">Admissions</a></li>
+              <li><a href="/">Student Life</a></li>
+              <li><a href="/news">News & Events</a></li>
+              <li><a href="/">Alumni Network</a></li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Contact Us</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="tel:+250788123456">+250 788 123 456</a></li>
+              <li><a href="mailto:info@rca.ac.rw">info@rca.ac.rw</a></li>
+              <li><a href="/">Career Opportunities</a></li>
+              <li><a href="/">Industry Partnerships</a></li>
+              <li><a href="/">Technical Support</a></li>
+              <li><a href="/">Visit Campus</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="map-container" style="height: 400px; margin-top: 20px">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3996.6623189668153!2d29.517019120968936!3d-1.5999898701526092!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dcf9d0b19e6ea9%3A0x3ff8eddb2e77ab88!2sRwanda%20Coding%20Academy!5e0!3m2!1sen!2srw!4v1732559287783!5m2!1sen!2srw"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function() {
+  // Get the current year using the JavaScript Date object
+  var year = new Date().getFullYear();
+
+  // Use jQuery to find the element with the ID "current-year" and set its text
+  $('#current-year').text(year);
+});
+</script>
+
+    <!-- Copyright moved below -->
+    <div class="row mt-4">
+      <div class="col-12 text-center text-white">
+       <p>Copyright © <span id="current-year"></span> Rwanda Coding Academy. All rights reserved</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery/jquery.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery-easing/jquery.easing.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/jqBootstrapValidation.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/agency.min.js?1659960810"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/custom.js?1746448398"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/js/ns_basetheme.js?1682403794"></script>
+
+<!-- Render from EXT:ns_basetheme --><a href="#" id="ns_basetheme_back_to_top" title="Back to top">&uarr;</a>
+</body>
+</html>

@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="utf-8">
+<!-- 
+	+---------------------------------------------------------------------------+
+	|   A website based on the TYPO3 template by NITSANTech.com | T3Planet.com  |
+	+---------------------------------------------------------------------------+
+
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2025 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<link rel="icon" href="//fileadmin/user_upload/favicon.png" type="image/png">
+<title>Rwanda Coding Academy: campusLife</title>
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta name="twitter:card" content="summary" />
+
+
+<link rel="stylesheet" href="/typo3conf/ext/ns_basetheme/Resources/Public/css/ns_basetheme.css?1682403794" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/css/bootstrap.min.css?1659960810" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/fontawesome-free/css/all.min.css?1659960810" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kaushan+Script" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/agency.css?1743587661" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom.css?1761229814" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom2.css?1761229886" media="all">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/file_list/Resources/Public/Css/file_list.css?1743586914" media="all">
+
+
+
+
+
+
+<script data-ignore="1" data-cookieconsent="statistics" type="text/plain"></script><!-- Begin Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
+<script type="text/javascript" data-ignore="1">
+    window.cookieconsent_options = {
+        js:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookieconsent.min.js',
+        css:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/css/cookieconsent.min.css',
+        content: {
+            message:'We use cookies and other tracking technologies to personalize and improve your experience. By continuing to use our website, you consent to this.',
+            dismiss:'Accept',
+            allow:'Accept',
+            deny: 'Decline',
+            link:'Learn More',
+            href:'/terms-of-use',
+            policy: 'Cookie Policy',
+        },
+        theme: 'edgeless',
+        position: 'bottom-right',
+        type: 'opt-out',
+        dismissOnScroll: parseInt('0')||false,
+        palette: {
+            popup: {
+                background: '#212529',
+                text: '#FFFFFF'
+            },
+            button: {
+                background: '#FED136',
+                text: '#FFFFFF',
+            }
+        }
+    };
+</script>
+<script type="text/javascript" data-ignore="1" defer src="https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookie.min.js?v=9.5.2"></script>
+<!-- End Cookie Consent plugin -->
+<style></style>
+<link rel="canonical" href="https://rca.ac.rw/campus-life"/>
+</head>
+<body class="content"  id="page-top">
+<!-- Header -->
+<!-- Navigation -->
+<nav
+  class="navbar navbar-expand-lg navbar-dark fixed-top justify-content-around"
+  id="mainNav"
+>
+  <div class="row">
+    
+        <a class="navbar-brand js-scroll-trigger" href="/">
+          <img
+            src="/fileadmin/ns_theme_agency/rca_logo.png"
+            alt="logo"
+            class="angency-logo"
+            style="margin-right: 55px"
+          />
+          
+        </a>
+      
+    <button
+      class="navbar-toggler navbar-toggler-right"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarResponsive"
+      aria-controls="navbarResponsive"
+      aria-label="Toggle navigation"
+    >
+      Menu
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      
+  <ul class="navbar-nav text-uppercase ml-auto">
+    <li class="nav-item">
+      <a
+        href="/"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Home
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="about-rca"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        About RCA
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="academics"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Academics
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="news"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        News
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="innovations"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Innovations
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="publications"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Publications
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="campus-life"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Campus Life
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="admissions"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Admissions
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="contact"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Contact Us
+      </a>
+    </li>
+  </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+
+
+<!--TYPO3SEARCH_begin-->
+
+	<!-- Render main content colpost=0 -->
+	
+<div id="c53" class="frame frame-default frame-type-html frame-layout-0 "><!-- Hero Section --><section class="hero"><div class="hero__media"><div class="hero__image-container"><img 
+        src="fileadmin/user_upload/hero_image.png" 
+        alt="Rwanda Coding Academy Campus" 
+        class="hero__background active"
+        id="heroBackground"
+      ></div><div class="hero__overlay"></div></div><div class="hero__container"><div class="hero__content"><h1 class="hero__title">Campus life at RCA</h1><p class="hero__description">
+        Rwanda Coding Academy is a hub for young innovators, focusing on software programming and embedded systems to shape future tech leaders.
+      </p><p class="hero__text">
+        Students engage in hands-on projects, tackling real-world challenges while fostering a culture of problem-solving and creativity.
+      </p></div></div></section></div>
+
+
+<div id="c79" class="frame frame-default frame-type-html frame-layout-0 "><!DOCTYPE html><html lang="en"><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Campus Life - RCA</title><style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* layout */
+.about-section {
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.about-section__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0;
+  padding: 0 1rem;
+}
+
+/* sidebar navigation */
+.about-tabs {
+  width: 280px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 2rem;
+  padding-bottom: 1rem;
+  height: auto;
+  min-height: unset;
+}
+
+.about-tabs__list {
+  list-style: none;
+  padding: 1.5rem 0;
+}
+
+.about-tabs__item {
+  margin-bottom: 0.5rem;
+}
+
+.about-tabs__item a {
+  display: block;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.about-tabs__item:hover a,
+.about-tabs__item.active a {
+  background: #1a1f3a;
+  color: white;
+  border-left-color: #1a1f3a;
+  margin-right: 8px;
+}
+
+/* main content */
+.about-content {
+  flex: 1;
+  margin-left: 1.5rem;
+}
+
+.about-content__header {
+  background: white;
+  color: #333;
+  padding: 1.5rem;
+  border-radius: 12px 12px 0 0;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-content__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.breadcrumb {
+  background: #f8f9fa;
+  color: #666;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  display: inline-block;
+  border: 1px solid #e5e7eb;
+}
+
+.breadcrumb-separator {
+  margin: 0 0.5rem;
+  opacity: 0.7;
+}
+
+.about-content__tabs {
+  background: white;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  min-height: 600px;
+}
+
+.about-content__tab {
+  display: none;
+  padding: 2rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.about-content__tab.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.about-content__tab p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.about-content__tab h3 {
+  color: #1e3a8a;
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.about-content__tab ul {
+  list-style: none;
+  margin: 2rem 0;
+}
+
+.about-content__tab li {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 4px solid #1a1f3a;
+}
+
+.about-content__tab li strong {
+  color: #1e3a8a;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* image gallery */
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.image-placeholder {
+  background: linear-gradient(135deg, #e5e7eb, #f3f4f6);
+  border: 2px dashed #9ca3af;
+  border-radius: 8px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.image-placeholder:hover {
+  border-color: #1a1f3a;
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+}
+
+.image-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.single-image {
+  height: 250px;
+}
+
+.large-image {
+  height: 300px;
+  grid-column: 1 / -1;
+}
+
+/* team members */
+.team-members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.team-member {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #1a1f3a;
+  transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+}
+
+.team-member__name {
+  color: #1e3a8a;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.team-member__role {
+  color: #1a1f3a;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.team-member__description {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* statistics cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat-card {
+  background: #1a1f3a;
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* responsive design */
+@media (max-width: 1024px) {
+  .about-content__title {
+    font-size: 2.2rem;
+  }
+
+  .about-section__container {
+    padding: 0 1rem;
+  }
+
+  .about-content__tab {
+    padding: 1.5rem;
+  }
+
+  .about-tabs {
+    width: 240px;
+    top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section__container {
+    flex-direction: column;
+    padding: 0 0.8rem;
+  }
+
+  .about-tabs {
+    width: 100%;
+    position: static;
+    height: auto;
+    min-height: auto;
+    border-radius: 8px;
+    overflow-x: auto;
+  }
+
+  .about-tabs__list {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.8rem 0.5rem;
+  }
+
+  .about-tabs__item {
+    flex-shrink: 0;
+  }
+
+  .about-tabs__item a {
+    padding: 0.7rem 1rem;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .about-content {
+    margin: 1rem 0 0;
+  }
+
+  .about-content__title {
+    font-size: 1.8rem;
+  }
+
+  .breadcrumb {
+    font-size: 0.8rem;
+  }
+
+  .about-content__tab {
+    padding: 1rem;
+  }
+
+  .image-gallery,
+  .image-row,
+  .team-members,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .large-image,
+  .single-image {
+    height: auto !important;
+    max-height: 250px;
+  }
+
+  iframe,
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  .stat-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+
+  .about-content__title {
+    font-size: 1.5rem;
+  }
+
+  .about-tabs__item a {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .about-content__tab p {
+    font-size: 1rem;
+  }
+}
+
+    </style></head><body><!-- Campus Life Section with Tabs --><section class="about-section"><div class="about-section__container"><!-- Tab Navigation --><div class="about-tabs"><ul class="about-tabs__list"><li class="about-tabs__item active" data-tab="student-life"><a href="#student-life">Students Life</a></li><li class="about-tabs__item" data-tab="facilities"><a href="#facilities">Facilities</a></li><li class="about-tabs__item" data-tab="clubs"><a href="#clubs">Clubs</a></li><li class="about-tabs__item" data-tab="events"><a href="#events">Events</a></li><li class="about-tabs__item" data-tab="housing"><a href="#housing">Housing</a></li><li class="about-tabs__item" data-tab="sports"><a href="#sports">Sports</a></li></ul></div><!-- Tab Content --><div class="about-content"><div class="about-content__header"><h2 class="about-content__title">Campus Life</h2><div class="breadcrumb"><span>Campus Life</span><span class="breadcrumb-separator">></span><span id="current-section">Facilities</span></div></div><div class="about-content__tabs"><!-- Facilities Tab --><div class="about-content__tab active" id="facilities"><p>Our campus is purpose-built to support innovation and creativity. Students benefit from modern lecture halls equipped with state-of-the-art digital smart boards, high-performance computing labs with the latest hardware, and dedicated project zones designed for collaborative work.</p><div class="image-gallery"><div class="image-placeholder large-image">Modern Lecture Halls & Smart Classrooms</div></div><p>Facilities also include a comprehensive hardware lab for electronics and robotics experimentation, featuring 3D printers, Arduino kits, and advanced testing equipment. Our multimedia studio provides professional-grade video editing suites and sound recording booths for creative projects.</p><div class="image-row"><div class="image-placeholder single-image">Hardware & Robotics Lab</div><div class="image-placeholder single-image">Multimedia Studio</div><div class="image-placeholder single-image">Computing Labs</div></div><p>Collaborative tech lounges scattered throughout campus provide informal spaces where students can brainstorm and build together. These spaces are equipped with whiteboards, comfortable seating, and power outlets for laptops and devices.</p><h3>Sustainable Infrastructure</h3><p>Beyond academics, RCA offers a resource-rich environment featuring solar-powered study gardens that provide quiet outdoor spaces for reflection and study. Our VR/AR testing rooms allow students to experiment with cutting-edge immersive technologies, while uninterrupted Wi-Fi zones across campus ensure seamless learning and research connectivity.</p><div class="stats-grid"><div class="stat-card"><span class="stat-number">12+</span><span class="stat-label">Modern Classrooms</span></div><div class="stat-card"><span class="stat-number">5</span><span class="stat-label">Computer Labs</span></div><!-- <div class="stat-card"><span class="stat-number">5</span><span class="stat-label">Specialized Studios</span></div> --><div class="stat-card"><span class="stat-number">100%</span><span class="stat-label">Campus Wi-Fi Coverage</span></div></div><img src="yeter.png" alt="Campus Overview & Study Gardens" class="large-image" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px;"></div><!-- Student Life Tab --><div class="about-content__tab" id="student-life"><p>Student life at RCA is dynamic, inclusive, and designed to promote leadership and well-being. Beyond the rigorous academic schedule, students participate in community initiatives, host themed nights, and collaborate on interdisciplinary projects that blend creativity and technology.</p><div class="image-gallery"><div class="image-placeholder single-image">Community Initiatives</div><div class="image-placeholder single-image">Themed Campus Events</div></div><p>There is a strong culture of peer support and mentorship, where senior students help newcomers adjust through comprehensive welcome programs and intensive coding bootcamps. These programs are designed to build technical skills while fostering lasting friendships and professional networks.</p><h3>Daily Life Experience</h3><p>A typical day at RCA starts with morning activities in our fitness center or meditation gardens. Students attend lectures, participate in hands-on lab sessions, and engage in project work throughout the day. Evenings are filled with club activities, study groups, and social events that create a vibrant campus atmosphere.</p><div class="image-row"><div class="image-placeholder single-image">Morning Activities</div><div class="image-placeholder single-image">Study Groups</div><div class="image-placeholder single-image">Evening Social Events</div></div><p>Life at RCA is not just about learning—it's about becoming part of a forward-thinking community driven by purpose, innovation, and mutual support. Our students graduate not only with technical expertise but also with the leadership skills and emotional intelligence needed to make a positive impact in the world.</p><div class="image-placeholder large-image">Campus Community Life</div></div><!-- Clubs Tab --><div class="about-content__tab" id="clubs"><p>RCA's club culture empowers students to explore, lead, and innovate beyond the classroom. Each club is student-led, fostering collaboration, soft skills, and domain-specific excellence. With over 10 active clubs, there's something for every interest and passion.</p><div class="image-placeholder large-image">Club Fair & Activities Showcase</div><h3>Technology & Innovation Clubs</h3><ul><li><strong>CyberKnights Club</strong> – A cybersecurity-focused club where students engage in ethical hacking, CTF competitions, and digital forensics training. Members also host workshops on securing networks and systems, participating in national and international cybersecurity competitions.</li><li><strong>CodeTech Club</strong>Codetech club is a student-led community at rwanda coding academy that helps learners build real-world software skills. we focus on coding, teamwork, open-source contributions, and soft skills bridging the gap between classroom theory and practical development.</li><li><strong>Brainiacs</strong> – Dedicated to mentoring first-year students in foundational programming and project-based learning. It emphasizes real-world application of software development, agile practices, and team collaboration through hackathons and coding challenges.</li></ul><div class="image-row"><iframe src="https://www.youtube.com/embed/fx9nVS_vNKE" title="CyberKnights CTF Competition" class="single-image" style="width: 100%; height: 250px; border: none; border-radius: 8px;" allowfullscreen></iframe><div class="image-placeholder single-image">Brainiacs Mentoring Session</div></div><h3>Creative & Arts Clubs</h3><ul><li><strong>Arts & Design Club</strong> – A creative space for students passionate about digital art, UI/UX design, animation, and multimedia storytelling. The club organizes design challenges, portfolio reviews, and collaborates with industry professionals.</li><li><strong>Media Club</strong> – Trains students in digital storytelling, journalism, and content creation. Members produce campus news, manage podcasts, and run social media campaigns, gaining hands-on experience in communication and media production.</li><li><strong>Traditional Troupe Club</strong> – Celebrates Rwandan culture through traditional dance, music, and storytelling. The club preserves heritage by training members in authentic performances and showcasing Rwanda's rich traditions at campus events and national festivals.</li></ul><div class="image-gallery"><div class="image-placeholder single-image">Design Workshop</div><div class="image-placeholder single-image">Media Production</div><div class="image-placeholder single-image">Traditional Dance Performance</div></div><h3>Leadership & Personal Development</h3><ul><li><strong>PLP (Peace & Love Proclaimers)</strong> – A values-based club promoting empathy, emotional intelligence, and mental wellness. PLP organizes dialogues, mindfulness sessions, and peer support activities that contribute to a positive campus culture.</li><li><strong>Public Speaking & Debate Club</strong> – Focused on communication, critical thinking, and public discourse. Students practice structured argumentation and engage in inter-school debates and speaking contests.</li><li><strong>Business Club</strong> – Encourages entrepreneurship, financial literacy, and innovation. Members develop startup ideas, pitch to mentors, and simulate real-world business cases to gain industry readiness.</li><li><strong>Reading Club</strong> – Fosters a love for literature and continuous learning. Members explore diverse genres, hold book discussions, and host reading marathons to enhance comprehension, critical thinking, and public speaking skills.</li></ul><div class="image-row"><div class="image-placeholder single-image">Debate Competition</div><div class="image-placeholder single-image">Business Pitch Event</div></div><p>Club membership provides invaluable opportunities for leadership development, networking, and skill building that complement academic learning. Many clubs also organize inter-school competitions and community outreach programs.</p></div><!-- Events Tab --><div class="about-content__tab" id="events"><p>Events at RCA go beyond entertainment—they are catalysts for learning, innovation, and networking. From national hackathons and AI bootcamps to TEDx-style student talks, every event is designed to elevate both knowledge and exposure to industry trends and global perspectives.</p><div class="image-gallery"><div class="image-placeholder large-image">RCA TechFest Main Stage</div></div><h3>Annual Signature Events</h3><p>Annual highlights include the RCA TechFest, our flagship technology conference featuring keynote speakers from global tech companies, startup showcases, and innovation competitions. Women in Tech Week celebrates diversity in technology with workshops, panel discussions, and mentorship sessions led by successful female tech leaders.</p><div class="image-row"><div class="image-placeholder single-image">Women in Tech Panel</div><div class="image-placeholder single-image">Hackathon Teams</div><div class="image-placeholder single-image">Industry Networking</div></div><h3>Regular Programming</h3><p>Code4Impact brings together students to develop solutions for social challenges, while industry mixer sessions provide direct access to global tech leaders, alumni, and potential employers. These events create pathways for internships, mentorship, and career opportunities.</p><p>Cultural nights celebrate the diversity of our student body with food festivals, music performances, and art exhibitions. Film screenings and documentary nights spark discussions about technology ethics, social impact, and global issues, encouraging students to think critically about their role as future tech leaders.</p><div class="stats-grid"><div class="stat-card"><span class="stat-number">50+</span><span class="stat-label">Annual Events</span></div><div class="stat-card"><span class="stat-number">400+</span><span class="stat-label">Event Participants</span></div><div class="stat-card"><span class="stat-number">25+</span><span class="stat-label">Industry Partners</span></div></div><div class="image-placeholder large-image">Cultural Night Celebrations</div></div><!-- Housing Tab --><div class="about-content__tab" id="housing"><p>RCA offers structured, secure, and student-friendly housing designed to create a supportive living environment that enhances the academic experience. Our dormitories are gender-segregated and equipped with modern amenities to ensure comfort and safety for all residents.</p><div class="image-gallery"><div class="image-placeholder large-image">Dormitory Buildings Overview</div></div><h3>Living Facilities</h3><p>Each dormitory features shared lounges with comfortable seating and entertainment systems, high-speed Wi-Fi throughout all buildings, and dedicated study corners with proper lighting and furniture for academic work. House captains, elected by residents, support peer governance and conflict resolution within the hostels, fostering a sense of community and shared responsibility.</p><div class="image-row"><div class="image-placeholder single-image">Dormitory Common Area</div><div class="image-placeholder single-image">Study Rooms</div><div class="image-placeholder single-image">Student Bedrooms</div></div><h3>Dining & Wellness</h3><p>Dining services provide nutritious meals catering to diverse dietary needs, including vegetarian, vegan, and special dietary requirements. Our kitchen staff works with nutritionists to ensure balanced meals that support student health and academic performance.</p><p>Weekly cleaning services maintain hygienic living spaces, while access to on-campus medical care ensures that health concerns are addressed promptly. Dedicated residential staff are available 24/7 to ensure that student welfare remains a top priority, providing support for both emergency situations and day-to-day concerns.</p><div class="image-row"><img src="erga.png" alt="Dining Hall" class="single-image" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px;"><div class="image-placeholder single-image">Medical Center</div></div><p>Living on campus fosters responsibility, community spirit, and productivity. Students develop lifelong friendships, learn valuable life skills, and benefit from the convenience of being close to academic and recreational facilities.</p><div class="stats-grid"><div class="stat-card"><span class="stat-number">2</span><span class="stat-label">Dormitory Buildings</span></div><div class="stat-card"><span class="stat-number">600+</span><span class="stat-label">Housing Capacity</span></div><div class="stat-card"><span class="stat-number">24/7</span><span class="stat-label">Security & Support</span></div></div></div><!-- Sports Tab --><div class="about-content__tab" id="sports"><div class="our-team__container"><p class="our-team__description">
+                                Our campus encourages a healthy lifestyle through various sports activities and recreational programs. We believe that physical fitness and mental well-being are essential components of a well-rounded education, complementing academic excellence with physical development and team-building skills.
+                            </p><div class="image-gallery"><div class="image-placeholder large-image">Sports Complex & Athletic Fields</div></div><h3>Competitive Sports Programs</h3><div class="team-members"><!-- Football Team --><div class="team-member"><h3 class="team-member__name">Football Team</h3><p class="team-member__role">Competitive and Recreational</p><p class="team-member__description">
+                                        Our football team competes in inter-school tournaments and regional championships, providing students with excellent opportunities to showcase their talent and represent the campus in sporting events. Regular training sessions focus on skill development, teamwork, and strategic play.
+                                    </p></div><!-- Basketball Team --><div class="team-member"><h3 class="team-member__name">Basketball Team</h3><p class="team-member__role">Men's & Women's Teams</p><p class="team-member__description">
+                                        Our basketball teams engage in competitive leagues and friendly matches, promoting teamwork and sportsmanship among students. Both men's and women's teams train regularly and participate in inter-collegiate competitions throughout the academic year.
+                                    </p></div><!-- Volleyball Team --><div class="team-member"><h3 class="team-member__name">Volleyball Team</h3><p class="team-member__role">Indoor & Beach Volleyball</p><p class="team-member__description">
+                                        Students can participate in both indoor and beach volleyball, developing coordination, communication, and team strategy skills. Our teams regularly compete in regional tournaments and host inter-school volleyball championships.
+                                    </p></div></div><div class="image-row"><div class="image-placeholder single-image">Football Training</div><div class="image-placeholder single-image">Basketball Court</div><div class="image-placeholder single-image">Volleyball M
+
+
+				
+					
+
+
+
+				
+				
+					
+
+
+
+				
+			</div>
+
+
+	
+
+<!--TYPO3SEARCH_end-->
+
+<!-- Footer -->
+<!-- Footer -->
+
+<footer id="contact">
+  <div>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="row mt-4 px-4">
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Quick Links</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="/about">About RCA</a></li>
+              <li><a href="/">Academic Programs</a></li>
+              <li><a href="/admissions">Admissions</a></li>
+              <li><a href="/">Student Life</a></li>
+              <li><a href="/news">News & Events</a></li>
+              <li><a href="/">Alumni Network</a></li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Contact Us</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="tel:+250788123456">+250 788 123 456</a></li>
+              <li><a href="mailto:info@rca.ac.rw">info@rca.ac.rw</a></li>
+              <li><a href="/">Career Opportunities</a></li>
+              <li><a href="/">Industry Partnerships</a></li>
+              <li><a href="/">Technical Support</a></li>
+              <li><a href="/">Visit Campus</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="map-container" style="height: 400px; margin-top: 20px">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3996.6623189668153!2d29.517019120968936!3d-1.5999898701526092!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dcf9d0b19e6ea9%3A0x3ff8eddb2e77ab88!2sRwanda%20Coding%20Academy!5e0!3m2!1sen!2srw!4v1732559287783!5m2!1sen!2srw"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function() {
+  // Get the current year using the JavaScript Date object
+  var year = new Date().getFullYear();
+
+  // Use jQuery to find the element with the ID "current-year" and set its text
+  $('#current-year').text(year);
+});
+</script>
+
+    <!-- Copyright moved below -->
+    <div class="row mt-4">
+      <div class="col-12 text-center text-white">
+       <p>Copyright © <span id="current-year"></span> Rwanda Coding Academy. All rights reserved</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery/jquery.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery-easing/jquery.easing.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/jqBootstrapValidation.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/agency.min.js?1659960810"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/custom.js?1746448398"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/js/ns_basetheme.js?1682403794"></script>
+
+<!-- Render from EXT:ns_basetheme --><a href="#" id="ns_basetheme_back_to_top" title="Back to top">&uarr;</a>
+</body>
+</html>

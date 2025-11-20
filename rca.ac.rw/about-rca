@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="utf-8">
+<!-- 
+	+---------------------------------------------------------------------------+
+	|   A website based on the TYPO3 template by NITSANTech.com | T3Planet.com  |
+	+---------------------------------------------------------------------------+
+
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2025 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<link rel="icon" href="//fileadmin/user_upload/favicon.png" type="image/png">
+<title>Rwanda Coding Academy: About RCA</title>
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta name="twitter:card" content="summary" />
+
+
+<link rel="stylesheet" href="/typo3conf/ext/ns_basetheme/Resources/Public/css/ns_basetheme.css?1682403794" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/css/bootstrap.min.css?1659960810" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/fontawesome-free/css/all.min.css?1659960810" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kaushan+Script" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/agency.css?1743587661" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom.css?1761229814" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/ns_theme_agency/Resources/Public/css/custom2.css?1761229886" media="all">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" media="all">
+<link rel="stylesheet" href="/typo3conf/ext/file_list/Resources/Public/Css/file_list.css?1743586914" media="all">
+
+
+
+
+
+
+<script data-ignore="1" data-cookieconsent="statistics" type="text/plain"></script><!-- Begin Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
+<script type="text/javascript" data-ignore="1">
+    window.cookieconsent_options = {
+        js:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookieconsent.min.js',
+        css:'https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/css/cookieconsent.min.css',
+        content: {
+            message:'We use cookies and other tracking technologies to personalize and improve your experience. By continuing to use our website, you consent to this.',
+            dismiss:'Accept',
+            allow:'Accept',
+            deny: 'Decline',
+            link:'Learn More',
+            href:'/terms-of-use',
+            policy: 'Cookie Policy',
+        },
+        theme: 'edgeless',
+        position: 'bottom-right',
+        type: 'opt-out',
+        dismissOnScroll: parseInt('0')||false,
+        palette: {
+            popup: {
+                background: '#212529',
+                text: '#FFFFFF'
+            },
+            button: {
+                background: '#FED136',
+                text: '#FFFFFF',
+            }
+        }
+    };
+</script>
+<script type="text/javascript" data-ignore="1" defer src="https://rca.ac.rw/typo3conf/ext/ns_basetheme/Resources/Public/js/cookie.min.js?v=9.5.2"></script>
+<!-- End Cookie Consent plugin -->
+<style></style>
+<link rel="canonical" href="https://rca.ac.rw/about-rca"/>
+</head>
+<body class="content"  id="page-top">
+<!-- Header -->
+<!-- Navigation -->
+<nav
+  class="navbar navbar-expand-lg navbar-dark fixed-top justify-content-around"
+  id="mainNav"
+>
+  <div class="row">
+    
+        <a class="navbar-brand js-scroll-trigger" href="/">
+          <img
+            src="/fileadmin/ns_theme_agency/rca_logo.png"
+            alt="logo"
+            class="angency-logo"
+            style="margin-right: 55px"
+          />
+          
+        </a>
+      
+    <button
+      class="navbar-toggler navbar-toggler-right"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarResponsive"
+      aria-controls="navbarResponsive"
+      aria-label="Toggle navigation"
+    >
+      Menu
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      
+  <ul class="navbar-nav text-uppercase ml-auto">
+    <li class="nav-item">
+      <a
+        href="/"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Home
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="about-rca"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        About RCA
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="academics"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Academics
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="news"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        News
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="innovations"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Innovations
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="publications"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Publications
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="campus-life"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Campus Life
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="admissions"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Admissions
+      </a>
+    </li>
+    <li class="nav-item">
+      <a
+        href="contact"
+        class="nav-link js-scroll-trigger fs-5"
+        style="font-size: 0.8rem !important"
+      >
+        Contact Us
+      </a>
+    </li>
+  </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+
+
+<!--TYPO3SEARCH_begin-->
+
+	<!-- Render main content colpost=0 -->
+	
+<div id="c47" class="frame frame-default frame-type-html frame-layout-0 "><!-- Hero Section --><section class="hero"><div class="hero__media"><div class="hero__image-container"><img 
+        src="fileadmin/user_upload/hero_image.png" 
+        alt="RCA Background" 
+        class="hero__background active"
+        id="heroBackground"
+      ></div><div class="hero__overlay"></div></div><div class="hero__container"><div class="hero__content"><h1 class="hero__title">About RCA</h1><p class="hero__description">
+Rwanda Coding Academy (RCA) trains the next generation of software engineers and tech leaders. We focus on providing hands-on ICT education to solve real-world problems.
+      </p><p class="hero__text">
+       Our students gain the skills and knowledge to thrive in the global tech industry and make a positive impact in their communities.
+      </p></div></div></section></div>
+
+
+<div id="c48" class="frame frame-default frame-type-html frame-layout-0 "><!-- About Section with Tabs --><section class="about-section"><div class="about-section__container"><!-- Tab Navigation --><div class="about-tabs"><ul class="about-tabs__list"><li class="about-tabs__item" data-tab="mission"><a href="#mission">Mission</a></li><li class="about-tabs__item active" data-tab="vision"><a href="#vision">Vision</a></li><li class="about-tabs__item" data-tab="goals"><a href="#goals">Goals</a></li><li class="about-tabs__item" data-tab="history"><a href="#history">History</a></li><li class="about-tabs__item" data-tab="accreditation"><a href="#accreditation">Accreditation</a></li><li class="about-tabs__item" data-tab="organization"><a href="#organization">Organization</a></li></ul></div><!-- Tab Content --><div class="about-content"><div class="about-content__header"><h2 class="about-content__title">About RCA</h2></div><div class="about-content__tabs"><!-- Vision Tab --><div class="about-content__tab active" id="vision"><p>To Produce quality and excellence in software engineering workforce development.</p></div><!-- Mission Tab --><div class="about-content__tab" id="mission"><p>Our mission is to train young talented and gifted Rwandans in software programming, promote quality and excellence in coding skills, and position Rwanda as a software development talent hub.</p></div><!-- Goals Tab --><div class="about-content__tab" id="goals"><p>Our goals at RCA are centered on academic excellence, real-world applicability, and fostering a spirit of entrepreneurship. We aim to develop a robust educational environment where students can thrive and evolve as leaders in the tech sector.</p><p>We aim to increase industry partnerships, enhance research capabilities, and continuously improve the curriculum to reflect the latest technological advancements. Our goal is to prepare students for success in the competitive global job market and foster lifelong learning.</p><p>Through our innovative approach, we intend to produce highly skilled graduates who are equipped to drive technological progress and lead in their chosen fields.</p></div><!-- History Tab --><div class="about-content__tab" id="history"><p>Rwanda Coding Academy (RCA) was established as part of Rwanda's ambitious vision to become a knowledge-based economy and a regional tech hub. From its inception in 2019, RCA has been transforming Rwanda's ICT landscape through innovative, practical education in software development and cutting-edge technologies.</p><h3>Background & Motivation (Pre-2019)</h3><p>Rwanda had been investing heavily in ICT as a key driver of economic growth, but faced a shortage of skilled software engineers despite the growing tech industry. Existing institutions weren't producing enough job-ready programmers. Inspired by global coding schools like 42 (France), Holberton School (USA), and Moringa School (Kenya), Rwanda created its own specialized institution.</p><h3>Establishment (2019)</h3><p>Officially inaugurated on January 28, 2019 by President Paul Kagame in Nyabihu District, RCA was built with Rwf 5 billion (~$5 million) government funding. As a public, tuition-free institution, it welcomed its first intake of 60 students (later expanded to 120 per year).</p><h3>Mission & Objectives</h3><p>RCA was created to produce world-class software developers, reduce reliance on foreign IT experts, and promote innovation in AI, cybersecurity and IoT. The academy aligns with national strategies including Vision 2050, Digital Transformation Strategy (2025), and the Smart Rwanda Master Plan.</p><h3>Growth & Development (2020-Present)</h3><p>The first cohort began intensive training in 2020. By 2021-2022, RCA expanded partnerships with tech giants like Andela, Google and Microsoft. The academy graduated its first software engineers in 2023, introduced AI & cybersecurity tracks in 2024, and continues to scale up with advanced technologies.</p><h3>Key Milestones & Achievements</h3><ul><li>First coding-focused high school in Africa with 100% practical curriculum</li><li>Graduates working at KLab, BAG Innovation and Rwanda's ICT Chamber</li><li>Hosted national and regional hackathons</li><li>Integrated with Smart Education initiatives like OLPC</li></ul><h3>Future Goals</h3><p>RCA plans to expand enrollment to 120+ students annually, introduce blockchain and cloud computing specializations, strengthen industry partnerships, and become a model for African tech education.</p><p>Today, Rwanda Coding Academy stands as a pioneering institution that reflects Rwanda's commitment to becoming a global tech leader, shaping the next generation of African innovators through hands-on coding education.</p></div><!-- Accreditation Tab --><div class="about-content__tab" id="accreditation"><p>Rwanda Coding Academy (RCA) is fully accredited by the Government of Rwanda through the Ministry of Education and the Rwanda Education Board. This accreditation confirms that our academic programs are designed, delivered, and assessed according to the highest national educational standards. RCA’s mission is to nurture world-class software engineers, embedded systems specialists, and cybersecurity experts who can contribute meaningfully to Rwanda’s digital transformation and beyond.</p><p>As part of our accreditation guidelines, RCA ensures that all programs undergo periodic reviews and quality audits conducted by external evaluators and educational authorities. This guarantees that the curriculum remains relevant, rigorous, and aligned with both national priorities and global industry standards. Our students benefit from a learning environment that prioritizes excellence, innovation, and accountability at every stage of their education.</p><p>Internationally, RCA aligns its programs with global benchmarks in computer science and engineering education. Our accreditation reflects compliance with international best practices in teaching, research, and industry partnerships. This global recognition makes it easier for RCA graduates to pursue higher education abroad or to enter competitive technology job markets around the world with confidence and credibility.</p><p>Our curriculum is built on a solid foundation of theoretical knowledge combined with hands-on, project-based learning. RCA accreditation requires that we continuously update our teaching methods to incorporate emerging technologies such as Artificial Intelligence, Cybersecurity, Internet of Things (IoT), and Data Science. This ensures that our students graduate not only with strong technical expertise but also with the ability to adapt quickly to an ever-evolving tech landscape.</p><p>In addition to academic accreditation, RCA maintains strong collaborations with industry leaders, government agencies, and international partners. These collaborations provide additional layers of validation for our programs, ensuring that they are not only academically sound but also industry-relevant. Through internships, mentorships, and joint projects, our students gain practical exposure that complements their classroom learning.</p><p>Furthermore, RCA upholds strict accreditation guidelines regarding student welfare, faculty qualifications, and infrastructure standards. From providing state-of-the-art laboratories and modern learning facilities to ensuring that faculty members are highly qualified professionals, RCA consistently meets and exceeds the criteria required for institutional accreditation.</p><p>Ultimately, RCA’s accreditation is more than a formal recognition—it is a promise to parents, students, and the broader community that our academy will continue to deliver education of the highest quality. It reflects our unwavering commitment to developing Rwanda’s next generation of innovators, problem-solvers, and leaders in the global digital economy.</p></div><!-- Organization Tab --><div class="about-content__tab" id="organization"><div class="our-team__container"><p class="our-team__description">
+      At Rwanda Coding Academy, we are proud to have a dedicated and dynamic team that drives the academy's mission and vision. Our team is composed of experienced professionals who ensure that our students receive the best possible education and support.
+    </p><div class="team-members"><!-- Project Manager --><div class="team-member"><h3 class="team-member__name">Niyigena Papias</h3><p class="team-member__role">Project Manager</p><p class="team-member__description">
+          Niyigena plays a pivotal role in overseeing the smooth operation of all academy projects, ensuring that our initiatives align with the academy's goals and objectives. His leadership and organizational skills are key to the academy's success.
+        </p></div><!-- Accountant --><div class="team-member"><h3 class="team-member__name">Mukantwari Claudette</h3><p class="team-member__role">Accountant</p><p class="team-member__description">
+          The accountant is responsible for managing the academy's financial operations, ensuring transparency, and helping to allocate resources efficiently. This role ensures that the financial aspects of RCA run smoothly.
+        </p></div><!-- Discipline Staff --><div class="team-member"><h3 class="team-member__name">Karomba Benon & Mukashema Benilde</h3><p class="team-member__role">Discipline Staff</p><p class="team-member__description">
+    Karomba and Mukashema work closely with students to maintain a positive and disciplined learning environment. 
+    They play an essential role in fostering a conducive atmosphere for both learning and personal growth.
+  </p></div><!-- Nursing Staff --><div class="team-member"><h3 class="team-member__name">Tuyiringire Moise & Mukashema Benilde</h3><p class="team-member__role">Nursing Staff</p><p class="team-member__description">
+    Tuyiringire and Mukashema provide healthcare support to students, ensuring their well-being and offering 
+    medical assistance whenever needed. They contribute greatly to the health and safety of the RCA community.
+  </p></div><!-- Instructors --><div class="team-member"><h3 class="team-member__name">Instructors</h3><p class="team-member__role">Teaching Staff</p><p class="team-member__description">
+          Our instructors are the backbone of RCA, with each bringing expertise and passion for teaching the next generation of software developers. Their hands-on approach to learning ensures that our students are equipped with the necessary skills to succeed in the tech world.
+        </p></div></div></div></div></div></div></div></section></div>
+
+
+	
+
+<!--TYPO3SEARCH_end-->
+
+<!-- Footer -->
+<!-- Footer -->
+
+<footer id="contact">
+  <div>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="row mt-4 px-4">
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Quick Links</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="/about">About RCA</a></li>
+              <li><a href="/">Academic Programs</a></li>
+              <li><a href="/admissions">Admissions</a></li>
+              <li><a href="/">Student Life</a></li>
+              <li><a href="/news">News & Events</a></li>
+              <li><a href="/">Alumni Network</a></li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h2 class="text-light text-start">Contact Us</h2>
+            <ul
+              class="list-unstyled text-white"
+              style="gap: 12px; text-align: left; margin-left: 100px;"
+            >
+              <li><a href="tel:+250788123456">+250 788 123 456</a></li>
+              <li><a href="mailto:info@rca.ac.rw">info@rca.ac.rw</a></li>
+              <li><a href="/">Career Opportunities</a></li>
+              <li><a href="/">Industry Partnerships</a></li>
+              <li><a href="/">Technical Support</a></li>
+              <li><a href="/">Visit Campus</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="map-container" style="height: 400px; margin-top: 20px">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3996.6623189668153!2d29.517019120968936!3d-1.5999898701526092!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dcf9d0b19e6ea9%3A0x3ff8eddb2e77ab88!2sRwanda%20Coding%20Academy!5e0!3m2!1sen!2srw!4v1732559287783!5m2!1sen!2srw"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function() {
+  // Get the current year using the JavaScript Date object
+  var year = new Date().getFullYear();
+
+  // Use jQuery to find the element with the ID "current-year" and set its text
+  $('#current-year').text(year);
+});
+</script>
+
+    <!-- Copyright moved below -->
+    <div class="row mt-4">
+      <div class="col-12 text-center text-white">
+       <p>Copyright © <span id="current-year"></span> Rwanda Coding Academy. All rights reserved</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery/jquery.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/vendor/jquery-easing/jquery.easing.min.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/jqBootstrapValidation.js?1659960810"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/agency.min.js?1659960810"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_theme_agency/Resources/Public/js/custom.js?1746448398"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/typo3conf/ext/ns_basetheme/Resources/Public/js/ns_basetheme.js?1682403794"></script>
+
+<!-- Render from EXT:ns_basetheme --><a href="#" id="ns_basetheme_back_to_top" title="Back to top">&uarr;</a>
+</body>
+</html>
